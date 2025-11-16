@@ -1,9 +1,8 @@
 ---
 # this is used for local development and testing
-version: "3.0"
 services:
   little-link:
-    image: docker.local.hawwestin.net/hawwestin/littlelink-server:1.0.3
+    image: docker.local.hawwestin.net/hawwestin/littlelink-server:1.0.4
     container_name: littlelink-server
     environment:
       - META_TITLE=Hawwestin
@@ -44,5 +43,5 @@ services:
       - no-new-privileges:true
 networks:
   default:
-    external:
-      name: docker-static-vlan200
+    external: true
+    name: docker-static-vlan200
